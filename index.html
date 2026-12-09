@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hazel Mae Bundang | Portfolio</title>
+<meta name="description" content="Portfolio of Hazel Mae Bundang: photography, digital illustration, layout, 2D concept to 3D, and the Goldfish Memory 2D animated capstone.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#f6f3ee;--fg:#1c1a18;--mut:#6d675f;--card:#e9e4dc;--ac:#c2410c;--line:#d6cfc4}
+@media (prefers-color-scheme:dark){:root{--bg:#141311;--fg:#f1ede6;--mut:#9b948a;--card:#201e1b;--ac:#fb923c;--line:#33302b}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.1}
+nav{position:sticky;top:0;display:flex;gap:20px;justify-content:center;flex-wrap:wrap;padding:14px;background:var(--bg);border-bottom:1px solid var(--line);z-index:50;font-size:14px}
+nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--ac)}
+section{max-width:1080px;margin:0 auto;padding:72px 20px}
+.hero{padding-top:96px}.hero h1{font-size:clamp(40px,8vw,84px)}
+.hero p{max-width:560px;color:var(--mut);font-size:18px}
+.tag{color:var(--ac);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}.sub{color:var(--mut);margin:0 0 28px}
+.sh{font-size:24px;margin:44px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;align-items:start}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;align-items:start}
+.fr{width:100%;max-height:80vh;background:var(--card);border-radius:10px;overflow:hidden}
+.fr img{display:block;width:100%;height:100%;object-fit:contain}
+figure{margin:0}figcaption{font-size:13px;color:var(--mut);padding:6px 2px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start}
+.kind{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);margin-top:12px}
+.pcard h3{font-size:20px;margin:2px 0}.pcard p{margin:4px 0;color:var(--mut);font-size:14px}
+.chips{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}.chip{padding:6px 16px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--mut);font:inherit;font-size:14px;cursor:pointer}.chip.on{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.vid{background:#000;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+video{display:block;width:100%;max-height:75vh;background:#000}
+.btn{display:inline-block;padding:9px 18px;border:1px solid var(--ac);color:var(--ac);background:none;border-radius:999px;cursor:pointer;font:inherit;font-size:14px}
+.btn:hover{background:var(--ac);color:var(--bg)}
+.stage{display:flex;justify-content:center;perspective:2200px;padding:20px 0}
+.book{position:relative;width:min(92vw,980px);aspect-ratio:2000/705;transition:transform .6s;transform:translateX(-25%)}
+.book.mid{transform:none}.book.end{transform:translateX(25%)}
+.leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.1,.2,1);cursor:pointer}
+.leaf.f{transform:rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;background:var(--card);box-shadow:0 0 0 1px var(--line);overflow:hidden}
+.face.b{transform:rotateY(180deg)}.face img{width:100%;height:100%;object-fit:cover;display:block}
+.ctrl{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:12px}
+.ctrl span{color:var(--mut);font-size:14px;min-width:110px;text-align:center}
+footer{text-align:center;color:var(--mut);padding:40px 20px;border-top:1px solid var(--line);font-size:14px}
+a.c{color:var(--ac)}
+</style>
+</head>
+<body>
+<nav><a href="#work">Photos</a><a href="#design">Design</a><a href="#threed">2D to 3D</a><a href="#animation">Animation</a><a href="#artbook">Artbook</a><a href="#contact">Contact</a></nav>
+
+<section class="hero">
+<div class="tag">Multimedia · Layout · Animation</div>
+<h1>Hazel Mae Bundang</h1>
+<p>Entertainment and Multimedia Computing student and graphic layout artist, looking for an internship with a photography, videography or creative studio.</p>
+</section>
+
+<section id="work">
+<h2>Photography</h2>
+<p class="sub">Simple moments captured.</p>
+<div class="grid"><figure class="ph"><div class="fr" style="aspect-ratio:1024/768"><img src="images/work-01.webp" width="1024" height="768" alt="Architectural" loading="lazy"></div><figcaption>Architectural</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:768/1024"><img src="images/work-02.webp" width="768" height="1024" alt="Portrait" loading="lazy"></div><figcaption>Portrait</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1024/768"><img src="images/work-03.webp" width="1024" height="768" alt="Wildlife" loading="lazy"></div><figcaption>Wildlife</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:960/1280"><img src="images/work-04.webp" width="960" height="1280" alt="Landscape" loading="lazy"></div><figcaption>Landscape</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:768/1024"><img src="images/work-05.webp" width="768" height="1024" alt="Still-Life" loading="lazy"></div><figcaption>Still-Life</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1280/854"><img src="images/work-06.webp" width="1280" height="854" alt="Candid" loading="lazy"></div><figcaption>Candid</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:854/1280"><img src="images/work-07.webp" width="854" height="1280" alt="Street-Shot" loading="lazy"></div><figcaption>Street-Shot</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1600/1068"><img src="images/work-08.webp" width="1600" height="1068" alt="Fashion" loading="lazy"></div><figcaption>Fashion</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:853/1280"><img src="images/work-09.webp" width="853" height="1280" alt="Commercial" loading="lazy"></div><figcaption>Commercial</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:853/911"><img src="images/work-10.webp" width="853" height="911" alt="Creative Shot" loading="lazy"></div><figcaption>Creative Shot</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:854/1280"><img src="images/work-11.webp" width="854" height="1280" alt="Photograph" loading="lazy"></div></figure><figure class="ph"><div class="fr" style="aspect-ratio:1024/768"><img src="images/work-12.webp" width="1024" height="768" alt="Animal Portraiture" loading="lazy"></div><figcaption>Animal Portraiture</figcaption></figure></div>
+</section>
+
+<section id="design">
+<h2>Digital Illustration &amp; Layout</h2>
+<p class="sub">Illustration pieces and publication, poster and social layouts.</p>
+<div class="chips" id="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="Illustration">Illustration</button><button class="chip" data-f="Layout">Layout</button></div>
+<div class="pgrid" id="pgrid"><article class="pcard" data-k="Illustration"><div class="fr" style="aspect-ratio:800/1280"><img src="images/design-1.webp" width="800" height="1280" alt="A Distant Warmth" loading="lazy"></div><div class="kind">Illustration</div><h3>A Distant Warmth</h3><p>A memory of Caelum who was gone too soon.</p><p>Illustrator · HiPaint</p></article><article class="pcard" data-k="Illustration"><div class="fr" style="aspect-ratio:1080/1080"><img src="images/design-2.webp" width="1080" height="1080" alt="Sa&#x27;yo Lang ang Tingin" loading="lazy"></div><div class="kind">Illustration</div><h3>Sa&#x27;yo Lang ang Tingin</h3><p>A distant attraction to someone.</p><p>Illustrator · HiPaint</p></article><article class="pcard" data-k="Illustration"><div class="fr" style="aspect-ratio:823/1079"><img src="images/design-3.webp" width="823" height="1079" alt="Busy Woman" loading="lazy"></div><div class="kind">Illustration</div><h3>Busy Woman</h3><p>A hint of tiredness.</p><p>Illustrator · HiPaint</p></article><article class="pcard" data-k="Layout"><div class="fr" style="aspect-ratio:1080/1080"><img src="images/design-4.webp" width="1080" height="1080" alt="TreydFest 2025 Teaser" loading="lazy"></div><div class="kind">Layout</div><h3>TreydFest 2025 Teaser</h3><p>BPSU&#x27;s Campus Student Government creative collaboration with Code: Creatives.</p><p>Layout Artist · Canva</p></article><article class="pcard" data-k="Layout"><div class="fr" style="aspect-ratio:1600/1341"><img src="images/design-5.webp" width="1600" height="1341" alt="Code: Creatives&#x27; Membership Drive" loading="lazy"></div><div class="kind">Layout</div><h3>Code: Creatives&#x27; Membership Drive</h3><p>Picnic themed publication material for a membership drive.</p><p>Layout Artist · Canva</p></article><article class="pcard" data-k="Layout"><div class="fr" style="aspect-ratio:1000/1000"><img src="images/design-6.webp" width="1000" height="1000" alt="Birthday Posting PubMat" loading="lazy"></div><div class="kind">Layout</div><h3>Birthday Posting PubMat</h3><p>Simple birthday posting layout for Code: Creatives&#x27; council members.</p><p>Layout Artist · Canva</p></article></div>
+<h3 class="sh">Character Concepts</h3>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))"><figure class="ph"><div class="fr" style="aspect-ratio:1280/720"><img src="images/char-1.webp" width="1280" height="720" alt="Wiley | Human Character Concept · HiPaint" loading="lazy"></div><figcaption>Wiley | Human Character Concept · HiPaint</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1280/720"><img src="images/char-2.webp" width="1280" height="720" alt="Traidan | Biped Character Concept · HiPaint" loading="lazy"></div><figcaption>Traidan | Biped Character Concept · HiPaint</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1280/720"><img src="images/char-3.webp" width="1280" height="720" alt="Raikazard | Quadruped Character Concept · HiPaint" loading="lazy"></div><figcaption>Raikazard | Quadruped Character Concept · HiPaint</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1280/720"><img src="images/char-4.webp" width="1280" height="720" alt="Orbie | Irregular Character Concept · HiPaint" loading="lazy"></div><figcaption>Orbie | Irregular Character Concept · HiPaint</figcaption></figure></div>
+<h3 class="sh">Environment Concepts</h3>
+<div class="grid"><figure class="ph"><div class="fr" style="aspect-ratio:1280/724"><img src="images/env-1.webp" width="1280" height="724" alt="Rural Environmental Concept · HiPaint" loading="lazy"></div><figcaption>Rural Environmental Concept · HiPaint</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1280/724"><img src="images/env-2.webp" width="1280" height="724" alt="Urban Environmental Concept · HiPaint" loading="lazy"></div><figcaption>Urban Environmental Concept · HiPaint</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1280/720"><img src="images/env-3.webp" width="1280" height="720" alt="Natural Landscape Concept · HiPaint" loading="lazy"></div><figcaption>Natural Landscape Concept · HiPaint</figcaption></figure><figure class="ph"><div class="fr" style="aspect-ratio:1280/724"><img src="images/env-4.webp" width="1280" height="724" alt="Irregular Environmental Concept · HiPaint" loading="lazy"></div><figcaption>Irregular Environmental Concept · HiPaint</figcaption></figure></div>
+</section>
+
+<section id="threed">
+<h2>2D Concept to 3D</h2>
+<p class="sub">From concept art to finished model.</p>
+<div class="pgrid"><article class="pcard"><div class="pair"><div class="fr" style="aspect-ratio:1280/905"><img src="images/c2d3d-1.webp" width="1280" height="905" alt="2D concept" loading="lazy"></div><div class="fr" style="aspect-ratio:691/656"><img src="images/c2d3d-2.webp" width="691" height="656" alt="3D result" loading="lazy"></div></div><div class="kind">2D → 3D</div><h3>Character Design to Model</h3><p>Illustrator &amp; 3D Model Artist · Blender</p></article><article class="pcard"><div class="pair"><div class="fr" style="aspect-ratio:612/557"><img src="images/c2d3d-3.webp" width="612" height="557" alt="2D concept" loading="lazy"></div><div class="fr" style="aspect-ratio:1600/808"><img src="images/c2d3d-4.webp" width="1600" height="808" alt="3D result" loading="lazy"></div></div><div class="kind">2D → 3D</div><h3>Environment Concept to Scene</h3><p>Illustrator &amp; 3D Model Artist · Unreal Engine</p></article><article class="pcard"><div class="pair"><div class="fr" style="aspect-ratio:302/488"><img src="images/c2d3d-5.webp" width="302" height="488" alt="2D concept" loading="lazy"></div><div class="fr" style="aspect-ratio:1280/720"><img src="images/c2d3d-6.webp" width="1280" height="720" alt="3D result" loading="lazy"></div></div><div class="kind">2D → 3D</div><h3>Prop Sketch to Asset</h3><p>Illustrator &amp; 3D Model Artist · 3Ds Maya</p></article></div>
+</section>
+
+<section id="animation">
+<h2>Animation</h2>
+<p class="sub">Goldfish Memory — 2D animated capstone thesis.</p>
+<div class="vid"><video controls playsinline preload="metadata" poster="video/poster.jpg"><source src="video/goldfish-memory.mp4" type="video/mp4"></video></div>
+</section>
+
+<section id="artbook">
+<h2>Capstone Artbook</h2>
+<p class="sub">Goldfish Memory | 2D animation thesis artbook layout. Click a page, or use the buttons, to turn it.</p>
+<div class="stage"><div class="book" id="book"></div></div>
+<div class="ctrl"><button class="btn" id="prev">&larr; Prev</button><span id="pg"></span><button class="btn" id="next">Next &rarr;</button></div>
+</section>
+
+<section id="contact">
+<h2>Let’s work together</h2>
+<p class="sub">Bataan Peninsula State University · Code: Creatives, Vice President &amp; Layout Artist</p>
+<p><a class="c" href="mailto:bundang.hazelmae@gmail.com">bundang.hazelmae@gmail.com</a> &middot; @hzel.m &middot; <a class="c" href="https://linkedin.com/in/hazel-bundang-1105cji">linkedin.com/in/hazel-bundang-1105cji</a></p>
+</section>
+<footer>© Hazel Mae Bundang</footer>
+
+<script>
+(function(){
+/* Builds artbook-01.webp to artbook-52.webp automatically */
+var pages=[];
+for(var p=1;p<=52;p++){pages.push('images/artbook-'+(p<10?'0':'')+p+'.webp')}
+var book=document.getElementById('book'),leaves=[],cur=0,n=pages.length/2;
+for(var i=0;i<n;i++){
+ var l=document.createElement('div');l.className='leaf';
+ l.innerHTML='<div class="face"><img data-src="'+pages[2*i]+'" alt="Artbook page '+(2*i+1)+'"></div><div class="face b"><img data-src="'+pages[2*i+1]+'" alt="Artbook page '+(2*i+2)+'"></div>';
+ (function(i,l){l.onclick=function(){go(l.classList.contains('f')?i:i+1)}})(i,l);
+ book.appendChild(l);leaves.push(l);
+}
+function load(i){if(i<0||i>=n)return;Array.prototype.forEach.call(leaves[i].querySelectorAll('img[data-src]'),function(m){m.src=m.dataset.src;m.removeAttribute('data-src')})}
+function go(k){
+ cur=Math.max(0,Math.min(n,k));
+ leaves.forEach(function(l,i){var f=i<cur;l.classList.toggle('f',f);l.style.zIndex=f?i:n-i});
+ for(var j=cur-3;j<=cur+3;j++)load(j);
+ book.className='book'+(cur===0?'':cur===n?' end':' mid');
+ document.getElementById('pg').textContent=cur===0?'Front cover':cur===n?'Back cover':'Pages '+(2*cur)+'–'+(2*cur+1);
+}
+document.getElementById('prev').onclick=function(){go(cur-1)};
+document.getElementById('next').onclick=function(){go(cur+1)};
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+go(0);
+Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){b.onclick=function(){
+ Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(x){x.classList.toggle('on',x===b)});
+ Array.prototype.forEach.call(document.getElementById('pgrid').children,function(c){c.style.display=(b.dataset.f==='all'||c.dataset.k===b.dataset.f)?'':'none'});
+}});
+})();
+</script>
+</body>
+</html>
